@@ -258,7 +258,7 @@ This application is deployed on **Render** as a web service.
    - **Build Command:** `pip install -r Project/requirements.txt`
    - **Start Command:** `python Project/app.py`
    - **Environment:** Python 3
-
+model link: https://handwritten-text-recognition-ka67.onrender.com
 > **Note:** The first load may take a few minutes as Hugging Face models are downloaded automatically.
 
 ---
